@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Envies → Dashboard",
+  "version": "1.1.0",
+  "description": "Envoie l'article affiché (photos, nom, prix) dans l'onglet Envies du dashboard, sur ce PC uniquement.",
+  "icons": { "48": "icon-48.png", "128": "icon-128.png" },
+  "action": { "default_icon": { "48": "icon-48.png", "128": "icon-128.png" }, "default_title": "Ajouter à mes envies", "default_area": "navbar" },
+  "background": { "service_worker": "background.js", "scripts": ["background.js"] },
+  "permissions": ["activeTab", "scripting", "storage", "unlimitedStorage", "alarms"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "content_security_policy": { "extension_pages": "script-src 'self'" },
+  "minimum_chrome_version": "121",
+  "browser_specific_settings": { "gecko": { "id": "envies@dashboard.perso", "strict_min_version": "128.0" } }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Envies → Dashboard</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px; background: radial-gradient(circle at 25% 20%, #2b1f6b, #07080d 65%); color: #eef0f7; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { width: min(520px, 100%); text-align: center; }
+  h1 { margin: 0 0 8px; font-size: 24px; overflow-wrap: anywhere; }
+  p { margin: 0 0 18px; color: #a9afc2; }
+  kbd { padding: 2px 7px; border-radius: 6px; background: #ffffff1a; font: inherit; }
+  .go { display: inline-block; padding: 12px 26px; border: 0; border-radius: 14px; background: linear-gradient(100deg, #a78bfa, #22d3ee); color: #0a0b12; font: 700 17px "Segoe UI", system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+  .go:disabled { opacity: .5; cursor: default; }
+  #fav { cursor: grab; margin: 6px 0 22px; }
+  #photo { display: block; max-width: 100%; height: 150px; margin: 0 auto 12px; border-radius: 12px; object-fit: contain; }
+  #ajout h1 { font-size: 18px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main id="pose" hidden>
+  <h1>Glisse ce bouton dans ta barre de favoris</h1>
+  <p>Barre cachée ? <kbd>Ctrl</kbd> + <kbd>Maj</kbd> + <kbd>B</kbd></p>
+  <a class="go" id="fav">＋ Envies</a>
+  <p id="aide">Ensuite, sur la page d'un article, clique dessus : il part dans tes envies. Le dashboard doit être ouvert.</p>
+</main>
+<main id="ajout" hidden>
+  <img id="photo" alt="" hidden>
+  <h1 id="nom"></h1>
+  <p id="info"></p>
+  <button class="go" id="ok" disabled>Ajouter à mes envies</button>
+</main>
+<script src="/favori.js"></script>
+</body>
+</html>

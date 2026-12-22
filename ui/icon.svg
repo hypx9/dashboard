@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset=".55" stop-color="#5b6cff"/>
+      <stop offset="1" stop-color="#14c8e6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".25" cy=".15" r=".8">
+      <stop offset="0" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#glow)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="56.5" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+  <!-- carte en verre -->
+  <rect x="52" y="62" width="152" height="140" rx="30" fill="url(#card)" stroke="#fff" stroke-opacity=".45" stroke-width="3"/>
+  <!-- coche -->
+  <path d="M86 134 L114 162 L170 102" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- étincelle -->
+  <path d="M196 34 C199 52 204 57 222 60 C204 63 199 68 196 86 C193 68 188 63 170 60 C188 57 193 52 196 34 Z" fill="#fff"/>
+</svg>
